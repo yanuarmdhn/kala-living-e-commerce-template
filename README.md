@@ -58,3 +58,9 @@ Palet "Tenang Earthy": Cloud Dancer `#F0EEE9`, Transformative Teal `#1C7E84`, cl
 ## Catatan
 
 Template statis satu file tanpa library tambahan. Data keranjang, pesanan, ulasan, produk, voucher, dan pengaturan tersimpan di `localStorage` browser. Login, pembayaran, dan label adalah simulasi sisi browser; autentikasi sungguhan, payment gateway, tarif kurir real-time, dan moderasi ulasan memerlukan backend pada toko produksi.
+
+## Quality assurance
+
+Manual cross-device QA (mobile phone and desktop) is documented in
+[TESTING.md](TESTING.md) — test cases, environments, and checklist — with
+real defects found and verified fixed in [BUGS.md](BUGS.md).
