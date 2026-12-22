@@ -12,14 +12,8 @@ Template toko online artisan home goods Indonesia dengan sisi pembeli dan penjua
 ### Mobile
 ![Preview mobile](screenshots/preview-mobile.png)
 
-### Seller Centre
-![Seller Centre desktop](screenshots/seller-desktop.png)
 
-### Login Seller Centre
-![Login Seller Centre](screenshots/seller-login.png)
 
-### Katalog Mobile
-![Katalog mobile](screenshots/catalog-mobile.png)
 
 ## Fitur Pembeli
 
@@ -37,7 +31,6 @@ Template toko online artisan home goods Indonesia dengan sisi pembeli dan penjua
 - Lacak pesanan nyata dengan kode pesanan dan email, timeline status, tombol diterima hanya setelah dikirim
 - Ulasan pembeli: bintang, teks, unggah foto, filter ulasan, aturan edit 1 kali dalam 7 hari
 
-## Fitur Penjual (Seller Centre)
 
 - Login penjual demo (seller@kalaliving.id / kala123), sesi persisten, lupa kata sandi, satu sesi dengan akun pembeli
 - Kelola voucher, pengaturan toko, notifikasi stok menipis dan pesanan masuk
